@@ -1,0 +1,862 @@
+[
+  {
+    "question": "What is the teaching profession?",
+    "answer": "The teaching profession involves educating students by planning lessons, delivering instruction, assessing learning outcomes, and fostering intellectual and social development. Teachers work across all levels from early childhood through higher education and serve as facilitators of knowledge, mentors, and role models."
+  },
+  {
+    "question": "What qualifications do you need to become a teacher?",
+    "answer": "To become a teacher you typically need a bachelor's degree in education or a subject area, completion of a state-approved teacher preparation program, and a valid teaching license or certification from your state. Many states also require passing scores on exams like the Praxis. A master's degree can enhance career prospects and is required in some states within a few years of initial certification."
+  },
+  {
+    "question": "What is a teaching license?",
+    "answer": "A teaching license (also called a teaching certificate or credential) is an official authorization issued by a state education agency that permits an individual to teach in public schools. It verifies that the holder has met education, testing, and clinical experience requirements. Licenses are typically subject-specific and grade-level-specific."
+  },
+  {
+    "question": "How do I get certified to teach?",
+    "answer": "To get certified, complete a bachelor's degree, finish an accredited teacher preparation program that includes student teaching, pass required state exams (such as Praxis or state-specific tests), submit a certification application to your state's department of education, and undergo a background check. Alternative certification routes exist for career changers who already hold a bachelor's degree in a non-education field."
+  },
+  {
+    "question": "What is alternative teacher certification?",
+    "answer": "Alternative teacher certification is a pathway that allows individuals with a bachelor's degree in a field other than education to become licensed teachers. Programs like Teach For America, TNTP Teaching Fellows, and state-specific alternative routes provide accelerated training, mentoring, and supervised classroom experience so career changers can enter the profession without completing a traditional education degree."
+  },
+  {
+    "question": "What subjects can teachers specialize in?",
+    "answer": "Teachers can specialize in a wide range of subjects including mathematics, English language arts, science (biology, chemistry, physics), social studies, history, foreign languages, art, music, physical education, computer science, special education, career and technical education, and English as a second language (ESL). Specializations vary by grade level and state requirements."
+  },
+  {
+    "question": "What is the difference between elementary and secondary teaching?",
+    "answer": "Elementary teachers (grades K-5 or K-6) typically teach multiple subjects to one class of students throughout the day, focusing on foundational literacy, numeracy, and social skills. Secondary teachers (grades 6-12 or 7-12) specialize in one or two subject areas and teach multiple sections of students. Secondary teaching requires deeper content knowledge, while elementary teaching demands broader pedagogical versatility."
+  },
+  {
+    "question": "What does a typical day look like for a teacher?",
+    "answer": "A typical teacher's day includes arriving early to prepare materials, teaching 4-6 class periods or instructional blocks, supervising students during transitions and lunch, grading assignments, meeting with colleagues for planning, communicating with parents, attending staff meetings, and staying after school for tutoring or extracurricular activities. Many teachers also spend evenings and weekends on lesson planning and grading."
+  },
+  {
+    "question": "How much do teachers earn?",
+    "answer": "Teacher salaries vary significantly by state, district, experience, and education level. The national average salary for public school teachers in the United States is approximately $65,000-$70,000 per year. Starting salaries average around $40,000-$45,000. Teachers with master's degrees and many years of experience can earn $80,000-$100,000 or more in higher-paying districts. Benefits typically include health insurance, retirement plans, and paid time off."
+  },
+  {
+    "question": "What are the highest paying states for teachers?",
+    "answer": "The highest paying states for teachers include New York, California, Massachusetts, Connecticut, New Jersey, and Washington, where average salaries range from $75,000 to over $90,000. However, cost of living should be considered. When adjusted for cost of living, states like Michigan, Pennsylvania, and Ohio can offer competitive real purchasing power for teachers."
+  },
+  {
+    "question": "What is teacher tenure?",
+    "answer": "Teacher tenure is a form of job protection granted after a probationary period, usually 3-5 years of satisfactory performance. Tenured teachers cannot be dismissed without due process, which requires documented cause and a formal hearing. Tenure is designed to protect teachers from arbitrary dismissal and political pressure, allowing them academic freedom. It does not guarantee lifetime employment but does require proper procedures for termination."
+  },
+  {
+    "question": "What is a teacher's union?",
+    "answer": "A teacher's union is a labor organization that represents teachers in collective bargaining with school districts over wages, benefits, working conditions, and other employment matters. The two largest teacher's unions in the United States are the National Education Association (NEA) and the American Federation of Teachers (AFT). Unions also advocate for education policy, provide professional development, and offer legal protection to members."
+  },
+  {
+    "question": "What is lesson planning?",
+    "answer": "Lesson planning is the process of designing structured instructional experiences to meet specific learning objectives. A good lesson plan includes clear objectives aligned to standards, an engaging opening activity, direct instruction or guided practice, independent practice, formative assessment, differentiation strategies for diverse learners, and a closing or reflection. Effective plans are flexible enough to adapt to student needs in real time."
+  },
+  {
+    "question": "What are learning objectives?",
+    "answer": "Learning objectives are specific, measurable statements that describe what students should know or be able to do by the end of a lesson or unit. They are written using Bloom's Taxonomy action verbs (such as identify, analyze, evaluate, create) and guide instruction, assessment, and student expectations. Well-written objectives follow the SMART framework: Specific, Measurable, Achievable, Relevant, and Time-bound."
+  },
+  {
+    "question": "What is Bloom's Taxonomy?",
+    "answer": "Bloom's Taxonomy is a hierarchical framework for categorizing educational objectives by cognitive complexity. The revised version (2001) includes six levels from lowest to highest: Remember, Understand, Apply, Analyze, Evaluate, and Create. Teachers use Bloom's Taxonomy to write learning objectives, design assessments, and create questions that promote higher-order thinking skills beyond simple recall."
+  },
+  {
+    "question": "What is differentiated instruction?",
+    "answer": "Differentiated instruction is a teaching approach where teachers proactively modify curriculum, teaching methods, resources, learning activities, and assessments to address the diverse readiness levels, interests, and learning profiles of students. It can involve differentiating content (what students learn), process (how they learn it), product (how they demonstrate learning), and learning environment. The goal is to maximize growth for every student."
+  },
+  {
+    "question": "What is formative assessment?",
+    "answer": "Formative assessment is ongoing, low-stakes evaluation used during instruction to monitor student learning, provide feedback, and adjust teaching strategies. Examples include exit tickets, think-pair-share, quick polls, whiteboards, observations, questioning, journal entries, and quizzes. Unlike summative assessments, formative assessments are not typically graded but inform instructional decisions in real time."
+  },
+  {
+    "question": "What is summative assessment?",
+    "answer": "Summative assessment evaluates student learning at the end of an instructional period against specific standards or benchmarks. Examples include final exams, standardized tests, end-of-unit projects, research papers, and portfolios. Summative assessments are typically graded and used for report cards, promotion decisions, and accountability. They measure what students have learned rather than guiding ongoing instruction."
+  },
+  {
+    "question": "What is classroom management?",
+    "answer": "Classroom management encompasses the strategies, techniques, and practices teachers use to create an organized, productive, and respectful learning environment. It includes establishing clear rules and routines, building positive relationships, using proactive behavior strategies, arranging the physical space effectively, managing transitions, and responding to disruptions consistently. Effective classroom management is considered one of the most critical skills for teacher success."
+  },
+  {
+    "question": "How do teachers handle disruptive students?",
+    "answer": "Teachers handle disruptive students through a progression of strategies: proactive prevention through relationship-building and engaging instruction, nonverbal redirection (proximity, eye contact), private verbal reminders, logical consequences tied to the behavior, restorative conversations, parent communication, and referrals to counselors or administrators for persistent issues. Effective teachers focus on understanding the root cause of behavior rather than just punishing it."
+  },
+  {
+    "question": "What is positive behavior intervention and support (PBIS)?",
+    "answer": "PBIS is a proactive, school-wide framework for establishing behavioral supports and social culture needed for academic and social success. It operates on three tiers: Tier 1 provides universal prevention for all students through clear expectations and positive reinforcement; Tier 2 offers targeted group interventions for at-risk students; Tier 3 delivers intensive, individualized support for students with significant behavioral needs."
+  },
+  {
+    "question": "What is an IEP?",
+    "answer": "An Individualized Education Program (IEP) is a legally binding document developed for each public school student who qualifies for special education services under the Individuals with Disabilities Education Act (IDEA). It outlines the student's present levels of performance, measurable annual goals, specific services and accommodations, placement decisions, and how progress will be measured. IEPs are developed by a team including teachers, parents, and specialists."
+  },
+  {
+    "question": "What is a 504 plan?",
+    "answer": "A 504 plan is a blueprint for how a school will provide accommodations and remove barriers for a student with a disability under Section 504 of the Rehabilitation Act. Unlike an IEP, a 504 plan does not require special education placement. It provides accommodations such as extended time on tests, preferential seating, modified assignments, or assistive technology to ensure equal access to education."
+  },
+  {
+    "question": "What is special education?",
+    "answer": "Special education is specifically designed instruction provided at no cost to parents to meet the unique needs of students with disabilities. It includes specially designed instruction, related services (speech therapy, occupational therapy, counseling), supplementary aids, and modifications delivered in the least restrictive environment. Special education serves students with learning disabilities, autism, emotional disturbances, intellectual disabilities, and other qualifying conditions."
+  },
+  {
+    "question": "What is inclusive education?",
+    "answer": "Inclusive education is the practice of educating students with disabilities alongside their non-disabled peers in general education classrooms to the maximum extent appropriate. It requires collaboration between general and special education teachers, appropriate accommodations and modifications, support services, and a school culture that values diversity. Research shows inclusive settings benefit both students with and without disabilities academically and socially."
+  },
+  {
+    "question": "What is scaffolding in teaching?",
+    "answer": "Scaffolding is an instructional technique where teachers provide temporary, structured support to help students master new concepts or skills. Supports are gradually removed as students develop proficiency. Examples include modeling, graphic organizers, sentence starters, think-alouds, guided practice, chunking complex tasks, and providing exemplars. The concept is rooted in Vygotsky's Zone of Proximal Development theory."
+  },
+  {
+    "question": "What is the Zone of Proximal Development?",
+    "answer": "The Zone of Proximal Development (ZPD), introduced by Lev Vygotsky, is the range between what a learner can do independently and what they can achieve with guidance from a more knowledgeable other. Instruction is most effective when it targets this zone. If content is too easy, students are bored; if too hard, they're frustrated. Teachers identify students' ZPD through assessment and provide scaffolding to help them progress."
+  },
+  {
+    "question": "What are the different learning styles?",
+    "answer": "Traditional learning style theories categorize learners as visual (learning through seeing), auditory (learning through hearing), read/write (learning through text), and kinesthetic (learning through doing) — known as the VARK model. While these categories are widely referenced, current research suggests that matching instruction to learning styles does not significantly improve outcomes. Instead, effective teaching uses multimodal instruction that engages multiple senses and cognitive processes."
+  },
+  {
+    "question": "What is project-based learning?",
+    "answer": "Project-based learning (PBL) is a student-centered pedagogy where students gain knowledge and skills by investigating and responding to authentic, complex questions or challenges over an extended period. Key elements include a driving question, sustained inquiry, authenticity, student voice and choice, reflection, critique and revision, and a public product. PBL develops critical thinking, collaboration, communication, and creativity."
+  },
+  {
+    "question": "What is inquiry-based learning?",
+    "answer": "Inquiry-based learning is an approach where students construct understanding through asking questions, investigating, and discovering answers themselves rather than receiving direct instruction. The teacher facilitates rather than lectures, guiding students through structured, guided, or open inquiry. It develops scientific thinking, curiosity, and problem-solving skills. The 5E model (Engage, Explore, Explain, Elaborate, Evaluate) is a common framework for inquiry-based lessons."
+  },
+  {
+    "question": "What is cooperative learning?",
+    "answer": "Cooperative learning is a structured instructional strategy where small groups of students work together toward shared learning goals. Unlike informal group work, cooperative learning requires positive interdependence (each member's contribution matters), individual accountability, face-to-face interaction, social skills development, and group processing. Research-backed strategies include Jigsaw, Think-Pair-Share, Numbered Heads Together, and Reciprocal Teaching."
+  },
+  {
+    "question": "What is the flipped classroom model?",
+    "answer": "The flipped classroom model reverses traditional instruction by having students learn new content at home through videos, readings, or online materials, and then use class time for hands-on activities, problem-solving, discussions, and collaborative work. This approach maximizes face-to-face time for deeper learning, allows students to learn at their own pace, and frees the teacher to provide individualized support during class."
+  },
+  {
+    "question": "What is Universal Design for Learning (UDL)?",
+    "answer": "Universal Design for Learning (UDL) is an educational framework that guides the design of flexible learning experiences to accommodate individual learning differences. It is built on three principles: provide multiple means of engagement (the why of learning), multiple means of representation (the what of learning), and multiple means of action and expression (the how of learning). UDL proactively designs curriculum to be accessible to all learners from the start."
+  },
+  {
+    "question": "What are state education standards?",
+    "answer": "State education standards are benchmarks that define what students should know and be able to do at each grade level in core subjects. They guide curriculum development, instruction, and assessment. Many states have adopted or adapted the Common Core State Standards for English language arts and mathematics, while the Next Generation Science Standards guide science instruction. States may also develop their own unique standards."
+  },
+  {
+    "question": "What are the Common Core State Standards?",
+    "answer": "The Common Core State Standards (CCSS) are a set of academic standards in English language arts and mathematics adopted by most U.S. states. They outline what students should learn at each grade level to be college and career ready by graduation. The standards emphasize critical thinking, problem-solving, evidence-based reasoning, and real-world application. They define the what but not the how — teachers choose their own curriculum and instructional methods."
+  },
+  {
+    "question": "What is standardized testing?",
+    "answer": "Standardized testing refers to assessments administered and scored in a consistent manner across all test-takers. In education, standardized tests like the SAT, ACT, state assessments, and NAEP are used to measure student achievement, evaluate school effectiveness, and inform policy. While proponents argue they provide objective data, critics point to cultural bias, narrowing of curriculum (teaching to the test), student stress, and inequitable impact on disadvantaged populations."
+  },
+  {
+    "question": "What is the role of a principal?",
+    "answer": "A school principal serves as the instructional leader and chief administrator of a school. Responsibilities include setting the school's vision and goals, supervising and evaluating teachers, managing the budget, ensuring student safety, maintaining discipline, fostering a positive school culture, communicating with parents and the community, implementing district and state policies, and driving continuous improvement in teaching and learning."
+  },
+  {
+    "question": "What is professional development for teachers?",
+    "answer": "Professional development (PD) encompasses ongoing learning opportunities that help teachers improve their knowledge, skills, and instructional practices. Effective PD is sustained over time, content-focused, involves active learning, supports collaboration, uses models of effective practice, provides coaching and expert support, offers feedback and reflection opportunities, and is school-embedded. Examples include workshops, conferences, PLCs, mentoring, peer observation, and graduate coursework."
+  },
+  {
+    "question": "What is a Professional Learning Community (PLC)?",
+    "answer": "A Professional Learning Community (PLC) is a collaborative team of educators who meet regularly to share expertise, examine student data, and work together to improve teaching effectiveness and student outcomes. PLCs focus on four key questions: What do we want students to learn? How will we know if they learned it? What will we do if they didn't? What will we do if they already know it? The PLC model is one of the most effective forms of professional development."
+  },
+  {
+    "question": "What is teacher burnout?",
+    "answer": "Teacher burnout is a state of chronic physical and emotional exhaustion caused by prolonged occupational stress. Symptoms include cynicism, detachment from students, reduced sense of accomplishment, fatigue, insomnia, and decreased job satisfaction. Contributing factors include excessive workload, lack of administrative support, student behavior challenges, low pay, limited autonomy, high-stakes accountability, and emotional labor. Approximately 44% of teachers leave the profession within the first five years."
+  },
+  {
+    "question": "How can teachers prevent burnout?",
+    "answer": "Teachers can prevent burnout by setting clear boundaries between work and personal time, prioritizing self-care (exercise, sleep, hobbies), building supportive relationships with colleagues, learning to say no to non-essential tasks, seeking mentorship, practicing mindfulness or stress-reduction techniques, maintaining focus on their purpose, pursuing professional growth in areas of interest, and advocating for better working conditions through unions or professional organizations."
+  },
+  {
+    "question": "What is the teacher shortage?",
+    "answer": "The teacher shortage refers to the nationwide difficulty in recruiting and retaining qualified teachers, particularly in high-need subjects (math, science, special education, bilingual education) and high-need schools (rural and urban). Contributing factors include low salaries compared to other professions, challenging working conditions, limited preparation program enrollment, high attrition rates, and lack of professional prestige. The shortage disproportionately impacts schools serving low-income and minority students."
+  },
+  {
+    "question": "What is student teaching?",
+    "answer": "Student teaching is a supervised, full-time clinical experience required in most teacher preparation programs. Typically lasting 12-16 weeks, student teachers work alongside a cooperating teacher in a real classroom, gradually assuming full teaching responsibilities. They plan and deliver lessons, assess students, manage the classroom, and participate in school activities. A university supervisor observes and evaluates their performance. Student teaching is often considered the most valuable component of teacher preparation."
+  },
+  {
+    "question": "What is a mentor teacher?",
+    "answer": "A mentor teacher is an experienced educator assigned to support a new or beginning teacher during their first years in the profession. Mentors provide guidance on lesson planning, classroom management, school culture, professional expectations, and emotional support. Effective mentoring programs include regular meetings, classroom observations with feedback, collaborative planning, and modeling of best practices. Research shows quality mentoring significantly improves new teacher retention and effectiveness."
+  },
+  {
+    "question": "What is teacher evaluation?",
+    "answer": "Teacher evaluation is the formal process used by school districts to assess teacher performance and effectiveness. Modern evaluation systems typically include classroom observations by administrators, student achievement data or growth measures, self-assessment, student and parent surveys, and professional growth goals. The Danielson Framework and Marzano Teacher Evaluation Model are widely used rubrics. Evaluations inform retention, tenure, professional development, and sometimes compensation decisions."
+  },
+  {
+    "question": "What is the Danielson Framework?",
+    "answer": "The Danielson Framework for Teaching is a research-based evaluation instrument that identifies the aspects of a teacher's responsibilities that promote improved student learning. It is organized into four domains: Planning and Preparation, Classroom Environment, Instruction, and Professional Responsibilities. Each domain contains components rated on four performance levels: Unsatisfactory, Basic, Proficient, and Distinguished. It is used in many districts for teacher observation and evaluation."
+  },
+  {
+    "question": "What is culturally responsive teaching?",
+    "answer": "Culturally responsive teaching is a pedagogy that recognizes the importance of including students' cultural references in all aspects of learning. Developed by Gloria Ladson-Billings, it involves maintaining high expectations for all students, using cultural knowledge and prior experiences to make learning relevant, developing critical consciousness about social inequities, building caring relationships, and creating inclusive curriculum that reflects diverse perspectives and contributions."
+  },
+  {
+    "question": "What is social-emotional learning (SEL)?",
+    "answer": "Social-emotional learning (SEL) is the process through which students develop and apply essential skills for managing emotions, building relationships, and making responsible decisions. The CASEL framework identifies five core competencies: self-awareness, self-management, social awareness, relationship skills, and responsible decision-making. Research shows SEL programs improve academic achievement, reduce behavioral problems, and enhance students' long-term mental health and well-being."
+  },
+  {
+    "question": "What is trauma-informed teaching?",
+    "answer": "Trauma-informed teaching recognizes that many students have experienced adverse childhood experiences (ACEs) that affect their learning, behavior, and development. This approach involves creating physically and emotionally safe classrooms, building trusting relationships, supporting student regulation, teaching coping skills, avoiding re-traumatization, and collaborating with counselors and families. Trauma-informed teachers understand that challenging behavior often reflects underlying pain rather than defiance."
+  },
+  {
+    "question": "What is educational technology?",
+    "answer": "Educational technology (EdTech) encompasses digital tools, platforms, and resources used to enhance teaching and learning. This includes learning management systems (Google Classroom, Canvas), interactive tools (Kahoot, Nearpod), adaptive learning software (Khan Academy, IXL), video conferencing (Zoom, Google Meet), collaboration tools (Google Docs, Padlet), assessment platforms (Quizizz, Formative), coding platforms, virtual labs, and augmented/virtual reality. Effective EdTech integration aligns technology with pedagogical goals."
+  },
+  {
+    "question": "How has technology changed teaching?",
+    "answer": "Technology has transformed teaching by enabling personalized learning through adaptive software, expanding access to resources and information, facilitating global collaboration, providing real-time data on student performance, supporting blended and remote learning models, enhancing engagement through interactive content, streamlining administrative tasks, and offering new ways to differentiate instruction. However, challenges include the digital divide, screen time concerns, data privacy, and the need for ongoing professional development."
+  },
+  {
+    "question": "What is blended learning?",
+    "answer": "Blended learning combines face-to-face instruction with online learning components, giving students some control over the time, place, path, or pace of their learning. Common models include the rotation model (students rotate between online and in-person stations), flex model (online learning is the backbone with teacher support), and enriched virtual model (students split time between school and remote learning). Blended learning personalizes education while maintaining the benefits of in-person interaction."
+  },
+  {
+    "question": "What happened to teaching during COVID-19?",
+    "answer": "The COVID-19 pandemic forced an unprecedented shift to remote and hybrid learning starting in March 2020. Teachers rapidly adapted to virtual instruction using video conferencing, digital platforms, and new assessment methods. Challenges included inequitable access to technology, student disengagement, learning loss (especially in math and reading), teacher burnout, and difficulty supporting students' social-emotional needs remotely. The pandemic accelerated EdTech adoption and highlighted the essential role of teachers and schools in children's lives."
+  },
+  {
+    "question": "What is remote teaching?",
+    "answer": "Remote teaching (also called distance learning or virtual instruction) delivers education to students who are not physically present in a classroom. It uses video conferencing, learning management systems, digital assignments, recorded lessons, and online assessments. Effective remote teaching requires clear expectations, regular student interaction, varied instructional methods, frequent formative assessment, and attention to student well-being. It became widespread during the COVID-19 pandemic and continues in many virtual school programs."
+  },
+  {
+    "question": "What is the role of a substitute teacher?",
+    "answer": "A substitute teacher temporarily replaces a regular classroom teacher who is absent due to illness, professional development, personal leave, or other reasons. Responsibilities include following lesson plans left by the regular teacher, maintaining classroom order, supervising students, and documenting the day's activities. Requirements vary by state — some require only a high school diploma while others require a bachelor's degree or substitute certification. Long-term substitutes may plan their own lessons."
+  },
+  {
+    "question": "What is a teaching portfolio?",
+    "answer": "A teaching portfolio is a curated collection of materials that documents a teacher's skills, practices, achievements, and professional growth. It typically includes a teaching philosophy statement, lesson plans, student work samples, assessment data, classroom photos or videos, evidence of professional development, letters of recommendation, and reflections on practice. Portfolios are used for job applications, certification renewal, tenure review, National Board certification, and personal professional growth."
+  },
+  {
+    "question": "What is National Board Certification?",
+    "answer": "National Board Certification is a voluntary, advanced teaching credential awarded by the National Board for Professional Teaching Standards (NBPTS). It involves a rigorous, performance-based assessment that takes 1-3 years to complete, including classroom video recordings, student work analysis, and written reflections demonstrating accomplished teaching. Board-certified teachers earn a nationally recognized credential, and many states and districts offer salary supplements. It is considered the gold standard in teaching."
+  },
+  {
+    "question": "What is the Praxis exam?",
+    "answer": "The Praxis exams are a series of standardized tests developed by Educational Testing Service (ETS) used by many states for teacher licensing and certification. Praxis Core measures basic academic skills in reading, writing, and mathematics. Praxis Subject Assessments measure content knowledge in specific teaching areas. Praxis PLT (Principles of Learning and Teaching) assesses pedagogical knowledge. Each state sets its own required tests and passing scores."
+  },
+  {
+    "question": "What is a master's degree in education?",
+    "answer": "A master's degree in education (M.Ed., M.A.T., or M.S.Ed.) is a graduate-level degree that deepens a teacher's content knowledge, pedagogical skills, or specialization area. Common concentrations include curriculum and instruction, educational leadership, special education, reading, TESOL, and educational technology. Benefits include salary increases (most districts pay more for advanced degrees), career advancement opportunities, improved teaching effectiveness, and eligibility for leadership roles. Programs typically take 1-3 years."
+  },
+  {
+    "question": "What career advancement opportunities exist for teachers?",
+    "answer": "Teachers can advance their careers in several directions: department head or team leader, instructional coach, curriculum specialist, assistant principal or principal, district-level administrator, superintendent, professor of education, educational consultant, curriculum developer, education policy analyst, nonprofit education leader, corporate trainer, or EdTech professional. Many advancement paths require additional education (master's or doctoral degree) and relevant certifications."
+  },
+  {
+    "question": "What is an instructional coach?",
+    "answer": "An instructional coach is an experienced educator who works alongside teachers to improve instructional practices and student outcomes. Coaches observe classrooms, provide non-evaluative feedback, model lessons, co-plan units, facilitate professional learning, analyze student data with teachers, and support implementation of new initiatives. Unlike administrators, coaches serve as confidential partners focused on growth rather than evaluation. Effective coaching is one of the most powerful forms of professional development."
+  },
+  {
+    "question": "What is curriculum development?",
+    "answer": "Curriculum development is the systematic process of designing, organizing, and refining instructional programs and materials. It involves identifying learning goals aligned to standards, selecting content and resources, designing learning experiences and assessments, sequencing instruction, and revising based on student performance data. Curriculum development can occur at the national, state, district, school, or individual teacher level. Key frameworks include Understanding by Design (UbD) and backward design."
+  },
+  {
+    "question": "What is backward design?",
+    "answer": "Backward design (also called Understanding by Design or UbD), developed by Grant Wiggins and Jay McTighe, is a curriculum planning approach that starts with the end in mind. The three stages are: (1) Identify desired results — what should students understand and be able to do? (2) Determine acceptable evidence — how will you know they've learned it? (3) Plan learning experiences and instruction — what activities will get them there? This approach ensures alignment between goals, assessments, and instruction."
+  },
+  {
+    "question": "What is the role of homework in education?",
+    "answer": "Homework's role in education is debated. Research by Harris Cooper suggests homework has little academic benefit in elementary school but can reinforce learning in middle and high school when it is meaningful, appropriately challenging, and limited in quantity (the 10-minute rule: 10 minutes per grade level). Effective homework extends classroom learning, builds independent study habits, and provides practice. Critics argue excessive homework causes stress, reduces family time, and widens achievement gaps."
+  },
+  {
+    "question": "What is the achievement gap?",
+    "answer": "The achievement gap refers to persistent disparities in academic performance between student groups based on race, ethnicity, socioeconomic status, gender, or disability status. Contributing factors include inequitable school funding, access to experienced teachers, poverty, cultural bias in curriculum and testing, tracking, and systemic racism. Closing the gap requires addressing root causes through equitable resource distribution, culturally responsive teaching, high expectations for all students, and community partnerships."
+  },
+  {
+    "question": "What is equity in education?",
+    "answer": "Equity in education means ensuring every student has access to the resources, opportunities, and support they need to succeed, which may differ from student to student. Unlike equality (giving everyone the same thing), equity recognizes that students start from different places and may need different levels of support. It involves addressing systemic barriers, providing targeted interventions, eliminating bias, diversifying curriculum, and creating inclusive school cultures where all students feel they belong."
+  },
+  {
+    "question": "What is restorative justice in schools?",
+    "answer": "Restorative justice in schools is an approach to discipline that focuses on repairing harm and restoring relationships rather than punishment. It uses practices like community circles, restorative conversations, peer mediation, and reentry circles to address conflicts and behavioral issues. Students who cause harm take responsibility and work to make things right with those affected. Research shows restorative practices reduce suspensions and expulsions, narrow racial discipline gaps, and improve school climate."
+  },
+  {
+    "question": "What is the school-to-prison pipeline?",
+    "answer": "The school-to-prison pipeline refers to policies and practices that push students, particularly students of color and those with disabilities, out of schools and into the juvenile and criminal justice systems. Contributing factors include zero-tolerance policies, excessive suspensions and expulsions, school-based policing, lack of counselors, underfunded schools, and implicit bias. Alternatives include restorative justice, PBIS, trauma-informed practices, and investing in counselors and mental health services rather than school resource officers."
+  },
+  {
+    "question": "What is parent-teacher communication?",
+    "answer": "Parent-teacher communication involves ongoing information sharing between families and teachers about student progress, behavior, and well-being. Effective methods include parent-teacher conferences, progress reports, newsletters, phone calls, emails, apps like ClassDojo or Remind, back-to-school nights, and home visits. Strong family-school partnerships improve student achievement, attendance, and behavior. Teachers should communicate proactively (not just when there are problems), be culturally sensitive, and make communication accessible in families' home languages."
+  },
+  {
+    "question": "What is a parent-teacher conference?",
+    "answer": "A parent-teacher conference is a scheduled meeting between a teacher and a student's parents or guardians to discuss the student's academic progress, social development, strengths, and areas for growth. Effective conferences are student-centered, begin with positive observations, include specific examples and data, set collaborative goals, and result in an action plan. Many schools also incorporate student-led conferences where students present their own work and reflect on their learning."
+  },
+  {
+    "question": "What is a school board?",
+    "answer": "A school board (also called a board of education) is an elected or appointed governing body that oversees public school districts. Responsibilities include setting district policy, approving budgets, hiring the superintendent, establishing curriculum standards, approving textbook adoptions, setting school boundaries, negotiating labor agreements, and ensuring compliance with state and federal laws. School boards represent the community's voice in local education governance."
+  },
+  {
+    "question": "What is the role of a school counselor?",
+    "answer": "A school counselor supports students' academic, career, and social-emotional development. Responsibilities include individual and group counseling, academic planning and scheduling, college and career guidance, crisis intervention, conflict resolution, classroom guidance lessons, consultation with teachers and parents, and advocacy for student needs. School counselors follow the ASCA National Model and are licensed professionals with master's degrees in school counseling."
+  },
+  {
+    "question": "What is the difference between a teacher and a professor?",
+    "answer": "Teachers typically work in K-12 schools, require state certification, focus on pedagogy and student development, follow state standards, and have structured schedules. Professors work in higher education, require advanced degrees (usually a PhD), focus on both teaching and research, have academic freedom in course design, may have tenure-track positions, and balance teaching with publishing, advising graduate students, and service to the institution. Community college instructors often need a master's degree and focus primarily on teaching."
+  },
+  {
+    "question": "What is early childhood education?",
+    "answer": "Early childhood education (ECE) encompasses programs and practices for children from birth through age 8, with particular focus on ages 3-5 (preschool and pre-kindergarten). ECE emphasizes play-based learning, social-emotional development, language acquisition, motor skills, and kindergarten readiness. Research shows high-quality ECE, especially for disadvantaged children, produces lasting benefits in academic achievement, health, and economic outcomes. Key programs include Head Start, state pre-K, and Montessori schools."
+  },
+  {
+    "question": "What is the Montessori method?",
+    "answer": "The Montessori method, developed by Dr. Maria Montessori, is an educational approach characterized by multi-age classrooms, student-chosen activities from prescribed options, long uninterrupted work periods, hands-on materials, collaborative play, and teacher-guided discovery rather than direct instruction. The teacher (called a guide) prepares the environment and observes rather than lectures. Montessori education emphasizes independence, intrinsic motivation, respect for individual development, and the child's natural desire to learn."
+  },
+  {
+    "question": "What is the Reggio Emilia approach?",
+    "answer": "The Reggio Emilia approach is an early childhood education philosophy originating in Italy that views children as capable, creative, and full of potential. Key principles include the child as an active constructor of knowledge, the environment as the 'third teacher,' documentation of children's work and learning processes, long-term projects driven by children's interests, collaboration among children and teachers, and strong community and parent involvement. Teachers serve as co-learners and researchers alongside children."
+  },
+  {
+    "question": "What is gifted education?",
+    "answer": "Gifted education provides differentiated curriculum and instruction to students who demonstrate high ability or potential in intellectual, creative, artistic, or leadership areas. Services include acceleration (grade skipping, subject acceleration), enrichment programs, pull-out programs, cluster grouping, independent study, mentorships, and specialized schools. Identification typically involves cognitive assessments, achievement tests, and teacher/parent nominations. Effective gifted education addresses both academic needs and social-emotional development."
+  },
+  {
+    "question": "What is English Language Learner (ELL) instruction?",
+    "answer": "ELL instruction supports students whose first language is not English in developing English proficiency while accessing grade-level content. Approaches include sheltered instruction (SIOP model), bilingual education, ESL pull-out and push-in programs, content-based language instruction, and dual language immersion. Effective strategies include visual supports, vocabulary pre-teaching, graphic organizers, cooperative learning, sentence frames, native language support, and culturally responsive materials. Teachers must differentiate for varying English proficiency levels."
+  },
+  {
+    "question": "What is STEM education?",
+    "answer": "STEM education integrates science, technology, engineering, and mathematics through interdisciplinary, applied approaches. It emphasizes hands-on learning, real-world problem-solving, critical thinking, collaboration, and innovation. STEM initiatives aim to prepare students for careers in high-demand fields. Effective STEM teaching uses project-based learning, design challenges, coding, robotics, data analysis, and connections to real-world issues. STEAM adds arts to promote creativity within technical disciplines."
+  },
+  {
+    "question": "What is literacy instruction?",
+    "answer": "Literacy instruction teaches students to read, write, speak, and listen effectively. The science of reading identifies five essential components: phonemic awareness, phonics, fluency, vocabulary, and comprehension. Effective literacy instruction includes explicit, systematic phonics, read-alouds, guided reading, independent reading, writing workshops, word study, and comprehension strategy instruction. The 'reading wars' between phonics-based and whole language approaches have largely been resolved in favor of a balanced, structured literacy approach grounded in research."
+  },
+  {
+    "question": "What is the science of reading?",
+    "answer": "The science of reading refers to the extensive body of research from cognitive science, neuroscience, linguistics, and education on how people learn to read. Key findings include the importance of systematic, explicit phonics instruction; the role of phonemic awareness as a foundation for decoding; the Simple View of Reading (reading = decoding x language comprehension); and that skilled reading requires automatic word recognition. This research has driven a national shift toward structured literacy approaches and away from cueing-based methods."
+  },
+  {
+    "question": "What is a growth mindset in education?",
+    "answer": "Growth mindset, a concept developed by psychologist Carol Dweck, is the belief that intelligence and abilities can be developed through effort, strategies, and help from others. In education, fostering growth mindset involves praising effort and strategies rather than innate ability, normalizing mistakes as learning opportunities, teaching brain plasticity, providing challenging tasks, and giving specific feedback that promotes improvement. Students with growth mindsets are more resilient, persistent, and open to challenge."
+  },
+  {
+    "question": "What is Response to Intervention (RTI)?",
+    "answer": "Response to Intervention (RTI) is a multi-tiered framework for identifying and supporting students with learning difficulties. Tier 1 provides high-quality core instruction for all students. Tier 2 offers targeted small-group interventions for students not meeting benchmarks. Tier 3 delivers intensive, individualized interventions for students with significant needs. Student progress is monitored at each tier using data-based decision-making. RTI can help identify students who may need special education evaluation and prevents over-identification."
+  },
+  {
+    "question": "What is data-driven instruction?",
+    "answer": "Data-driven instruction uses student assessment data to inform and adjust teaching practices. The cycle includes administering assessments, analyzing results to identify patterns and gaps, developing targeted action plans, implementing instructional changes, and reassessing. Data sources include formative assessments, benchmark tests, standardized tests, exit tickets, and student work analysis. Effective data use requires a culture of continuous improvement, protected time for data analysis, and support for teachers in interpreting and acting on data."
+  },
+  {
+    "question": "What is the achievement gap between low-income and affluent students?",
+    "answer": "The socioeconomic achievement gap is one of the largest and most persistent disparities in education. Students from low-income families score significantly lower on standardized tests, graduate at lower rates, and attend college at lower rates than affluent peers. Contributing factors include unequal school funding, fewer experienced teachers in high-poverty schools, limited access to enrichment activities, food and housing insecurity, health disparities, and chronic stress. Addressing the gap requires both in-school interventions and broader social policy changes."
+  },
+  {
+    "question": "What is school funding?",
+    "answer": "Public school funding in the U.S. comes primarily from three sources: local property taxes (averaging 45%), state funds (averaging 45%), and federal funds (averaging 10%). This reliance on local property taxes creates significant funding disparities between wealthy and poor communities. Per-pupil spending varies dramatically across states and districts. Efforts to equalize funding include state funding formulas, weighted student funding, and legal challenges. Adequate and equitable funding is critical for teacher salaries, class sizes, facilities, programs, and resources."
+  },
+  {
+    "question": "What is Title I?",
+    "answer": "Title I is a federal program that provides financial assistance to schools with high percentages of students from low-income families. Part of the Elementary and Secondary Education Act (ESEA), Title I funds support supplemental instructional services, professional development, parent engagement, and other strategies to help disadvantaged students meet challenging academic standards. Schools can operate as Title I Schoolwide (if 40%+ low-income) or Targeted Assistance programs."
+  },
+  {
+    "question": "What is IDEA?",
+    "answer": "The Individuals with Disabilities Education Act (IDEA) is a federal law that ensures students with disabilities receive a Free Appropriate Public Education (FAPE) in the Least Restrictive Environment (LRE). IDEA guarantees rights including evaluation, an Individualized Education Program (IEP), related services, parental participation, procedural safeguards, and due process. It covers 13 disability categories and applies to students ages 3-21. IDEA also provides early intervention services for infants and toddlers (Part C)."
+  },
+  {
+    "question": "What is FERPA?",
+    "answer": "The Family Educational Rights and Privacy Act (FERPA) is a federal law that protects the privacy of student education records. It gives parents (and eligible students over 18) the right to access their child's records, request corrections, and control disclosure of personally identifiable information. Schools must have written consent before releasing records except in specific circumstances. FERPA applies to all schools that receive federal funding and has important implications for how teachers handle student information."
+  },
+  {
+    "question": "What is No Child Left Behind?",
+    "answer": "No Child Left Behind (NCLB), enacted in 2002, was a reauthorization of ESEA that increased federal accountability requirements in education. It mandated annual standardized testing in grades 3-8 and once in high school, required schools to demonstrate Adequate Yearly Progress (AYP), imposed consequences for underperforming schools, and required 'highly qualified' teachers. Critics argued it overemphasized testing and punished struggling schools. NCLB was replaced by the Every Student Succeeds Act (ESSA) in 2015."
+  },
+  {
+    "question": "What is ESSA?",
+    "answer": "The Every Student Succeeds Act (ESSA), signed in 2015, replaced NCLB and reauthorized ESEA. ESSA shifted more decision-making authority back to states while maintaining accountability requirements. States must test students annually, set challenging standards, identify and support low-performing schools, report achievement data disaggregated by subgroup, and develop improvement plans. ESSA gives states flexibility in setting goals, selecting assessments, and designing accountability systems. It also supports well-rounded education, safe schools, and effective use of technology."
+  },
+  {
+    "question": "What is a charter school?",
+    "answer": "A charter school is a publicly funded, independently operated school that operates under a charter (contract) granted by an authorizing body. Charter schools have more flexibility than traditional public schools in curriculum, staffing, and budget but must meet performance standards outlined in their charter. They cannot charge tuition, must admit students through lottery if oversubscribed, and must comply with civil rights laws. Performance varies widely — some outperform, some underperform, and many perform similarly to traditional public schools."
+  },
+  {
+    "question": "What is the difference between public and private schools?",
+    "answer": "Public schools are funded by government (taxes), free to attend, open to all students, must follow state standards and testing requirements, employ certified teachers, and are governed by school boards. Private schools are funded by tuition and donations, can be selective in admissions, set their own curriculum and standards, may or may not require teacher certification, and are governed by independent boards. Private schools include religious, independent, and preparatory schools. There are approximately 50 million public school and 5 million private school students in the U.S."
+  },
+  {
+    "question": "What is homeschooling?",
+    "answer": "Homeschooling is the education of children at home by parents or tutors rather than in formal school settings. Regulations vary by state, ranging from no oversight to mandatory testing and curriculum approval. Reasons include religious beliefs, dissatisfaction with school quality, special needs, flexibility, and safety concerns. Homeschool approaches include traditional textbooks, classical education, Charlotte Mason, unschooling, and online programs. Approximately 3-5% of U.S. school-age children are homeschooled. Research generally shows favorable academic outcomes, though selection effects complicate comparisons."
+  },
+  {
+    "question": "What are the benefits of being a teacher?",
+    "answer": "Benefits of teaching include making a meaningful difference in students' lives, intellectual stimulation, job stability, summer and holiday breaks, health insurance and retirement benefits, ongoing learning and growth, building community relationships, the joy of seeing students succeed, creativity in lesson design, and the deep satisfaction of a purpose-driven career. Many teachers cite the relationships with students and the 'lightbulb moments' as the most rewarding aspects of the profession."
+  },
+  {
+    "question": "What are the challenges of teaching?",
+    "answer": "Challenges include low pay relative to education level and workload, long hours beyond the school day, student behavior management, large class sizes, limited resources and materials, high-stakes testing pressure, lack of respect or professional prestige, emotional labor, administrative burden (paperwork, meetings), keeping up with changing standards and technology, addressing diverse student needs, and the impact of student trauma and poverty on learning. Despite these challenges, most teachers find the work deeply meaningful."
+  },
+  {
+    "question": "What is the history of public education in the United States?",
+    "answer": "U.S. public education evolved from colonial dame schools and Latin grammar schools to Horace Mann's Common School movement in the 1830s-40s, which established free, universal, state-funded education. The late 1800s saw compulsory attendance laws and the growth of high schools. The 20th century brought desegregation (Brown v. Board of Education, 1954), Title IX (1972), IDEA (1975), and federal accountability measures (NCLB, 2002; ESSA, 2015). Each era reflected broader social movements toward greater access, equity, and quality in education."
+  },
+  {
+    "question": "What was Brown v. Board of Education?",
+    "answer": "Brown v. Board of Education (1954) was a landmark U.S. Supreme Court case that declared racial segregation in public schools unconstitutional, overturning the 'separate but equal' doctrine established in Plessy v. Ferguson (1896). The unanimous decision, delivered by Chief Justice Earl Warren, found that separate educational facilities are inherently unequal. The ruling was a catalyst for the Civil Rights Movement and led to desegregation efforts, though implementation was slow and met with significant resistance."
+  },
+  {
+    "question": "What is Title IX?",
+    "answer": "Title IX of the Education Amendments of 1972 is a federal civil rights law that prohibits sex-based discrimination in any school or education program that receives federal funding. While best known for its impact on women's athletics, Title IX also addresses sexual harassment, sexual assault, gender-based bullying, and equal treatment in academics. Schools must have a Title IX coordinator and procedures for investigating complaints. Title IX has dramatically expanded opportunities for women and girls in education and sports."
+  },
+  {
+    "question": "What is the role of technology in classroom assessment?",
+    "answer": "Technology transforms classroom assessment through real-time data collection (Kahoot, Socrative, Plickers), adaptive testing that adjusts to student ability, automated grading of objective items, learning analytics dashboards, digital portfolios, peer feedback platforms, formative assessment apps (Nearpod, Pear Deck), and AI-powered writing feedback tools. Benefits include immediate feedback, reduced grading time, richer data analysis, and more engaging assessment formats. Teachers still play the essential role of interpreting data and making instructional decisions."
+  },
+  {
+    "question": "What is student engagement?",
+    "answer": "Student engagement refers to the degree of attention, curiosity, interest, and passion that students show in their learning. It encompasses behavioral engagement (participation, attendance, effort), cognitive engagement (investment in learning, self-regulation, strategic thinking), and emotional engagement (sense of belonging, interest, positive attitudes). Strategies to increase engagement include relevance to students' lives, student choice, active learning, collaborative work, authentic tasks, positive relationships, and culturally responsive instruction."
+  },
+  {
+    "question": "What is the importance of reading aloud to students?",
+    "answer": "Reading aloud is one of the most effective practices in education. Benefits include building vocabulary, developing listening comprehension, modeling fluent reading, exposing students to complex text structures, building background knowledge, fostering a love of reading, strengthening the student-teacher relationship, and introducing diverse perspectives. Jim Trelease's 'The Read-Aloud Handbook' and research consistently show that read-aloud is valuable across all grade levels, not just for young children."
+  },
+  {
+    "question": "What is a rubric?",
+    "answer": "A rubric is a scoring guide that defines criteria and performance levels for evaluating student work. Analytic rubrics assess each criterion separately with individual scores. Holistic rubrics assign a single overall score based on the total quality. Effective rubrics have clear criteria, descriptive performance levels, and are shared with students before the assignment. Benefits include consistency in grading, transparency of expectations, specific feedback, and student self-assessment. Rubrics can be used for essays, projects, presentations, and any performance-based assessment."
+  },
+  {
+    "question": "What is the importance of play in education?",
+    "answer": "Play is essential to children's cognitive, social, emotional, and physical development. Through play, children develop problem-solving skills, creativity, language, self-regulation, social negotiation, and executive function. Research supports play-based learning especially in early childhood education, where structured play activities build foundational academic skills while maintaining developmental appropriateness. Finland's education system, which emphasizes play and recess, consistently produces top academic results. Recess and unstructured play time remain important through elementary school."
+  },
+  {
+    "question": "What is a learning management system (LMS)?",
+    "answer": "A learning management system is a software platform used to create, deliver, manage, and track educational content and courses. Popular LMS platforms in K-12 include Google Classroom, Canvas, Schoology, and Microsoft Teams for Education. Features include assignment distribution and submission, grade management, discussion forums, content organization, communication tools, quiz builders, analytics, and integration with other educational tools. LMS platforms became essential during remote learning and continue to support both in-person and blended instruction."
+  },
+  {
+    "question": "What is the impact of class size on learning?",
+    "answer": "Research consistently shows that smaller class sizes, particularly in early grades, improve student achievement. The STAR (Student-Teacher Achievement Ratio) study in Tennessee found that students in classes of 13-17 outperformed those in classes of 22-26, with the greatest benefits for minority and low-income students. Smaller classes allow more individualized attention, better classroom management, stronger relationships, and more engaged instruction. However, class size reduction is expensive, and its benefits are closely tied to what teachers do differently with fewer students."
+  },
+  {
+    "question": "What is teacher autonomy?",
+    "answer": "Teacher autonomy refers to the professional freedom teachers have to make decisions about curriculum, instructional methods, assessment, pacing, and classroom management. Research shows that higher autonomy is associated with greater job satisfaction, lower burnout, increased creativity, and better student outcomes. However, the standards and accountability movement has reduced autonomy in many contexts. Effective systems balance autonomy with accountability, giving teachers freedom in how they teach while maintaining shared expectations for what students learn."
+  },
+  {
+    "question": "What is an education degree?",
+    "answer": "An education degree prepares individuals for careers in teaching and education. Undergraduate options include a Bachelor of Education (B.Ed.), Bachelor of Science in Education (B.S.Ed.), or Bachelor of Arts in Education (B.A.Ed.). Graduate options include Master of Education (M.Ed.), Master of Arts in Teaching (M.A.T.), Educational Specialist (Ed.S.), and Doctor of Education (Ed.D.) or Ph.D. in Education. Programs include coursework in pedagogy, child development, assessment, content areas, and supervised clinical experience."
+  },
+  {
+    "question": "What is action research in education?",
+    "answer": "Action research is a reflective process where teachers systematically investigate their own practice to improve student outcomes. The cycle involves identifying a problem or question, reviewing literature, collecting data (observations, assessments, surveys), analyzing results, implementing changes, and reflecting on outcomes. Action research empowers teachers as professionals, bridges theory and practice, promotes evidence-based decision-making, and contributes to school improvement. It is often used in graduate programs and professional learning communities."
+  },
+  {
+    "question": "What is the Socratic method in teaching?",
+    "answer": "The Socratic method is a teaching approach based on asking and answering questions to stimulate critical thinking and illuminate ideas. Rather than providing information directly, the teacher poses thought-provoking questions that guide students to examine their assumptions, consider multiple perspectives, and construct deeper understanding. Socratic seminars are structured discussions where students explore complex texts or ideas through open-ended questions. This method develops analytical thinking, communication skills, and intellectual humility."
+  },
+  {
+    "question": "What is experiential learning?",
+    "answer": "Experiential learning is a process where students learn through direct experience and reflection. Based on David Kolb's experiential learning cycle (concrete experience, reflective observation, abstract conceptualization, active experimentation), this approach includes internships, service learning, field trips, simulations, laboratory experiments, outdoor education, and study abroad. Experiential learning connects academic content to real-world applications, develops practical skills, increases motivation, and promotes deeper understanding than passive instruction alone."
+  },
+  {
+    "question": "What is a teaching philosophy?",
+    "answer": "A teaching philosophy is a personal statement that articulates a teacher's core beliefs about education, learning, and their role as an educator. It typically addresses views on the purpose of education, how students learn best, the teacher's role in the learning process, approaches to curriculum and assessment, commitment to diversity and inclusion, and classroom environment. Teaching philosophies are used in job applications, tenure reviews, and professional reflection. They should be authentic, specific, and supported by evidence from practice."
+  },
+  {
+    "question": "What is whole child education?",
+    "answer": "Whole child education is an approach that addresses the full range of students' developmental needs — cognitive, social, emotional, physical, and creative — rather than focusing exclusively on academic achievement. The ASCD Whole Child framework identifies five tenets: each student enters school healthy, learns in a physically and emotionally safe environment, is actively engaged, has access to personalized learning, and is challenged academically. This approach recognizes that academic success depends on meeting students' broader developmental needs."
+  },
+  {
+    "question": "What is gamification in education?",
+    "answer": "Gamification applies game design elements to educational contexts to increase motivation and engagement. Elements include points, badges, leaderboards, levels, quests, narratives, choice, immediate feedback, and collaboration. Digital platforms like Classcraft, Kahoot, and Duolingo use gamification extensively. Effective educational gamification aligns game mechanics with learning objectives, provides meaningful choices, offers multiple pathways to success, and avoids overemphasis on extrinsic rewards that can undermine intrinsic motivation."
+  },
+  {
+    "question": "What is formative feedback?",
+    "answer": "Formative feedback is specific, timely, actionable information given to students about their learning progress during the instructional process. Effective feedback describes what the student did well, identifies specific areas for improvement, suggests concrete next steps, and is delivered while students can still act on it. Research by John Hattie identifies feedback as one of the most powerful influences on learning. Feedback should focus on the task and process rather than the person, and should be forward-looking rather than merely evaluative."
+  },
+  {
+    "question": "What is grade inflation?",
+    "answer": "Grade inflation is the gradual increase in average grades without a corresponding improvement in student learning or achievement. Contributing factors include pressure from parents and administrators, desire to maintain student self-esteem, competition among schools, linking grades to teacher evaluations, and avoidance of conflict. Consequences include reduced grade meaningfulness, inflated GPAs that complicate college admissions, and students being unprepared for challenging work. Standards-based grading is one approach to combating grade inflation."
+  },
+  {
+    "question": "What is standards-based grading?",
+    "answer": "Standards-based grading (SBG) evaluates students against specific learning standards rather than using traditional percentage-based grades. Students receive separate ratings for each standard (typically on a 4-point scale: beginning, developing, proficient, advanced). SBG separates academic achievement from behavior (homework completion, participation), allows multiple attempts to demonstrate mastery, and provides clearer information about what students know. Critics raise concerns about implementation complexity, parent understanding, and GPA calculation for college applications."
+  },
+  {
+    "question": "What is the importance of recess?",
+    "answer": "Recess provides essential physical activity, social interaction, and unstructured play time that supports children's physical health, cognitive function, social skills, emotional regulation, and creativity. Research shows recess improves focus and behavior in subsequent classroom time, reduces stress, develops conflict resolution skills, and combats childhood obesity. The American Academy of Pediatrics recommends that recess not be withheld as punishment. Despite its benefits, many schools have reduced recess time due to academic pressure."
+  },
+  {
+    "question": "What is the role of arts in education?",
+    "answer": "Arts education (visual arts, music, theater, dance) develops creativity, critical thinking, self-expression, cultural awareness, and aesthetic appreciation. Research shows arts participation is associated with higher academic achievement, better school engagement, improved social skills, and stronger executive function. Arts integration — connecting arts with other subjects — deepens understanding across disciplines. Despite evidence of its benefits, arts education is often underfunded and reduced in schools facing budget constraints or testing pressure."
+  },
+  {
+    "question": "What is physical education?",
+    "answer": "Physical education (PE) is the educational course of physical activities designed to develop motor skills, fitness, health knowledge, and positive attitudes toward lifelong physical activity. Quality PE includes skill instruction, fitness development, cognitive understanding of health concepts, social interaction, and personal goal-setting. SHAPE America recommends 150 minutes per week for elementary students and 225 minutes for secondary students. PE contributes to reduced obesity, improved mental health, better academic performance, and lifelong health habits."
+  },
+  {
+    "question": "What is multilingual education?",
+    "answer": "Multilingual education teaches students in two or more languages, either through bilingual programs, dual language immersion, or heritage language programs. Research consistently shows that bilingual and multilingual education develops higher cognitive flexibility, metalinguistic awareness, and cultural competence while achieving equal or superior academic outcomes compared to English-only instruction. Dual language immersion programs, where instruction is delivered in two languages, are growing rapidly and benefit both native English speakers and English learners."
+  },
+  {
+    "question": "What is service learning?",
+    "answer": "Service learning is a teaching strategy that integrates community service with academic curriculum and structured reflection. Unlike volunteer work, service learning is tied to specific learning objectives and includes preparation, action, reflection, and celebration phases. Students apply classroom knowledge to address real community needs while developing civic responsibility, leadership, and empathy. Examples include environmental restoration projects in science, tutoring younger students in reading, or creating community resources in social studies."
+  },
+  {
+    "question": "What is a teaching assistant?",
+    "answer": "A teaching assistant (TA, also called a paraprofessional, instructional aide, or paraeducator) supports the lead teacher in classroom instruction and management. Responsibilities may include working with small groups, providing one-on-one support to students with special needs, preparing materials, supervising students, and assisting with clerical tasks. TAs typically need a high school diploma and may need additional credentials. Under IDEA, paraprofessionals play a crucial role in supporting students with disabilities in inclusive settings."
+  },
+  {
+    "question": "What is microteaching?",
+    "answer": "Microteaching is a teacher training technique where a pre-service or in-service teacher delivers a short (5-20 minute) lesson to a small group of peers or students, followed by feedback and reflection. It allows teachers to practice specific skills (questioning, transitions, explanations) in a low-stakes environment, receive immediate feedback, and re-teach the lesson incorporating improvements. Microteaching was developed at Stanford University in the 1960s and remains a staple of teacher preparation programs."
+  },
+  {
+    "question": "What is the importance of teacher diversity?",
+    "answer": "Teacher diversity is crucial because research shows students of color benefit academically and socially from having teachers who share their racial or cultural background. Diverse teachers serve as role models, have higher expectations for minority students, are less likely to refer them for disciplinary action, and bring diverse perspectives to curriculum and instruction. Currently, about 80% of U.S. teachers are white while the student population is majority minority. Increasing teacher diversity requires addressing recruitment, preparation, and retention barriers."
+  },
+  {
+    "question": "What is teacher leadership?",
+    "answer": "Teacher leadership refers to teachers who take on roles beyond the classroom to influence school improvement and educational practice. Teacher leaders may serve as department chairs, mentors, instructional coaches, PLC facilitators, curriculum writers, action researchers, policy advocates, or members of leadership committees. Effective teacher leadership retains skilled teachers in the profession by providing growth opportunities, amplifies teacher voice in decision-making, and improves instruction through peer-to-peer influence."
+  },
+  {
+    "question": "What is the impact of poverty on education?",
+    "answer": "Poverty significantly impacts educational outcomes through multiple pathways: food insecurity affects concentration and cognitive development, housing instability causes chronic absenteeism, limited access to healthcare affects physical and mental health, toxic stress impairs brain development and executive function, fewer books and educational resources at home limit early learning, and under-resourced schools provide less experienced teachers and fewer programs. Addressing these effects requires both school-based interventions and broader social policies addressing root causes of poverty."
+  },
+  {
+    "question": "What is a professional development plan?",
+    "answer": "A professional development plan (PDP) is a structured document that outlines a teacher's goals for professional growth, strategies for achieving those goals, resources needed, and a timeline. Effective PDPs are aligned to school improvement priorities, based on self-assessment and evaluation feedback, focused on improving student outcomes, and include measurable outcomes. Many states require teachers to maintain PDPs as part of licensure renewal. PDPs demonstrate commitment to lifelong learning and continuous improvement."
+  },
+  {
+    "question": "What is educational psychology?",
+    "answer": "Educational psychology is the scientific study of how people learn and the best practices for teaching. Key topics include cognitive development (Piaget, Vygotsky), motivation theories (intrinsic/extrinsic, self-determination, attribution), learning theories (behaviorism, constructivism, social learning), memory and information processing, assessment and measurement, individual differences, classroom management, and the psychology of instruction. Understanding educational psychology helps teachers design effective instruction, address diverse learning needs, and create supportive learning environments."
+  },
+  {
+    "question": "What is constructivism in education?",
+    "answer": "Constructivism is a learning theory positing that learners actively construct knowledge and meaning through their experiences, prior knowledge, and social interactions, rather than passively receiving information. Key theorists include Piaget (individual construction) and Vygotsky (social construction). Constructivist teaching involves hands-on activities, inquiry, discussion, collaboration, real-world problems, and reflection. The teacher serves as a facilitator who creates rich learning environments rather than simply transmitting knowledge."
+  },
+  {
+    "question": "What is behaviorism in education?",
+    "answer": "Behaviorism is a learning theory that focuses on observable behaviors and their relationship to environmental stimuli. Key concepts include classical conditioning (Pavlov), operant conditioning (Skinner), reinforcement (positive and negative), punishment, shaping, and extinction. In education, behaviorist principles inform behavior management systems (reward charts, token economies), direct instruction, programmed instruction, mastery learning, and drill-and-practice approaches. While influential, behaviorism is criticized for ignoring internal cognitive processes and intrinsic motivation."
+  },
+  {
+    "question": "What is multiple intelligences theory?",
+    "answer": "Howard Gardner's theory of multiple intelligences (1983) proposes that intelligence is not a single general ability but encompasses multiple distinct intelligences: linguistic, logical-mathematical, spatial, musical, bodily-kinesthetic, interpersonal, intrapersonal, and naturalistic. While widely influential in education and used to justify varied instructional approaches, the theory lacks strong empirical support from cognitive science research. Nonetheless, it has encouraged teachers to recognize and value diverse strengths in students beyond traditional academic abilities."
+  },
+  {
+    "question": "What is the debate about school choice?",
+    "answer": "School choice encompasses policies that allow families to select schools other than their assigned public school. Options include charter schools, magnet schools, voucher programs, education savings accounts, open enrollment, and private schools. Proponents argue choice increases competition, empowers families, and improves education quality. Critics argue it diverts funding from public schools, increases segregation, lacks accountability, and benefits already-advantaged families. Research on outcomes is mixed, with results varying significantly by program design and context."
+  },
+  {
+    "question": "What is the role of school culture?",
+    "answer": "School culture encompasses the shared beliefs, values, norms, traditions, and practices that shape the school community's experience. Positive school culture is characterized by high expectations for all students, mutual respect, collaborative relationships, trust between stakeholders, celebration of diversity, shared decision-making, and a focus on continuous improvement. Research shows school culture significantly impacts student achievement, teacher retention, parent engagement, and overall school effectiveness. Changing school culture requires sustained leadership and collective effort."
+  },
+  {
+    "question": "What is a magnet school?",
+    "answer": "A magnet school is a public school with a specialized curriculum or focus area (STEM, performing arts, International Baccalaureate, Montessori, etc.) designed to attract students from across a district. Originally created in the 1970s as a desegregation tool, magnet schools offer innovative programs, specialized teachers, and unique resources. Admission may be by application, lottery, or audition. Magnet schools aim to promote diversity while providing high-quality, themed education. They are funded by the school district and federal Magnet Schools Assistance Program."
+  },
+  {
+    "question": "What is the International Baccalaureate (IB) program?",
+    "answer": "The International Baccalaureate (IB) is a globally recognized educational framework offering four programs: Primary Years Programme (PYP, ages 3-12), Middle Years Programme (MYP, ages 11-16), Diploma Programme (DP, ages 16-19), and Career-related Programme (CP, ages 16-19). IB emphasizes international-mindedness, inquiry-based learning, critical thinking, community service, and holistic education. The DP includes extended essays, Theory of Knowledge, and Creativity Activity Service (CAS). IB programs are offered in over 5,000 schools worldwide."
+  },
+  {
+    "question": "What is Advanced Placement (AP)?",
+    "answer": "Advanced Placement (AP) is a program by the College Board that offers college-level courses and exams to high school students. Over 30 AP courses are available in subjects from AP Calculus to AP Art History. Students who score 3-5 on AP exams may receive college credit or advanced standing. AP courses provide rigorous curriculum, develop college readiness skills, and can strengthen college applications. Critics note access inequities, as AP availability varies significantly between affluent and under-resourced schools."
+  },
+  {
+    "question": "What is dual enrollment?",
+    "answer": "Dual enrollment (also called concurrent enrollment or dual credit) allows high school students to take college courses and earn both high school and college credit simultaneously. Students may attend classes at a college campus, take courses at their high school taught by qualified teachers, or participate in online college courses. Benefits include cost savings, college readiness preparation, and accelerated degree completion. Dual enrollment programs are expanding as a strategy to increase college access, particularly for underrepresented students."
+  },
+  {
+    "question": "What is the relationship between sleep and student performance?",
+    "answer": "Research strongly links adequate sleep to academic performance, attention, memory, emotional regulation, and physical health. Adolescents need 8-10 hours of sleep, but biological circadian shifts during puberty cause later sleep onset. The American Academy of Pediatrics recommends high schools start no earlier than 8:30 AM. Schools with later start times report improved attendance, reduced tardiness, better grades, fewer accidents, and improved mental health. Sleep deprivation is associated with lower academic achievement, increased behavioral problems, and higher rates of depression."
+  },
+  {
+    "question": "What is the role of nutrition in student learning?",
+    "answer": "Proper nutrition is essential for cognitive function, concentration, memory, and behavior in school. Hungry students have difficulty focusing, behave more disruptively, and score lower on assessments. Federal programs like the National School Lunch Program, School Breakfast Program, and Summer Food Service Program provide free or reduced-price meals to eligible students. Research shows school meal programs improve attendance, behavior, and academic performance. Many schools also have food pantries, backpack programs, and partnerships with community organizations to address food insecurity."
+  },
+  {
+    "question": "What is student mental health?",
+    "answer": "Student mental health is a growing concern, with rising rates of anxiety, depression, and suicidal ideation among children and adolescents. Schools play a critical role by providing counseling services, social-emotional learning programs, mental health screenings, crisis intervention, and referrals to outside providers. Teachers are often the first to notice warning signs. Creating a supportive school environment, reducing excessive pressure, building relationships, and training staff in Mental Health First Aid are important preventive strategies. The youth mental health crisis has intensified post-pandemic."
+  },
+  {
+    "question": "What is anti-bullying education?",
+    "answer": "Anti-bullying education encompasses school-wide programs and practices designed to prevent and respond to bullying. Effective programs include clear definitions and policies, staff training, student education about bullying types (physical, verbal, social, cyber), bystander intervention skills, reporting systems, restorative responses, and ongoing monitoring. Evidence-based programs like Olweus and KiVa have shown reductions in bullying. Cyberbullying adds complexity due to its 24/7 nature, anonymity, and wide reach. Schools must address both prevention and intervention."
+  },
+  {
+    "question": "What is cyberbullying?",
+    "answer": "Cyberbullying is bullying that takes place through digital devices and platforms including social media, text messages, gaming, and apps. Unlike traditional bullying, cyberbullying can occur 24/7, reach a wide audience instantly, be difficult to escape, and involve anonymity. Signs include withdrawal from devices, emotional distress after going online, changes in behavior, and declining grades. Schools address cyberbullying through digital citizenship education, clear policies, reporting mechanisms, counseling support, and partnerships with parents. Many states have laws requiring schools to address cyberbullying."
+  },
+  {
+    "question": "What is digital citizenship education?",
+    "answer": "Digital citizenship education teaches students to use technology responsibly, ethically, and safely. Core topics include online safety and privacy, digital footprint awareness, responsible social media use, recognizing misinformation, cyberbullying prevention, intellectual property and copyright, media literacy, digital etiquette, screen time balance, and online community engagement. Organizations like Common Sense Education provide free curriculum resources. Digital citizenship is increasingly integrated across subjects rather than taught as a standalone topic."
+  },
+  {
+    "question": "What is media literacy?",
+    "answer": "Media literacy is the ability to access, analyze, evaluate, create, and act on media messages across all formats. In education, media literacy teaching helps students identify bias, distinguish fact from opinion, recognize propaganda techniques, evaluate source credibility, understand how media shapes perceptions, detect misinformation and deepfakes, and become thoughtful media consumers and creators. Given the proliferation of information online and the spread of misinformation, media literacy is increasingly recognized as an essential 21st-century skill."
+  },
+  {
+    "question": "What are 21st-century skills?",
+    "answer": "21st-century skills are competencies essential for success in the modern world, often categorized as the 4 Cs: Critical Thinking, Communication, Collaboration, and Creativity. Broader frameworks also include digital literacy, information literacy, media literacy, flexibility, initiative, social skills, leadership, and metacognition. The Partnership for 21st Century Learning (P21) framework integrates these skills with core subjects and support systems. Educators emphasize these skills through project-based learning, technology integration, and authentic, real-world tasks."
+  },
+  {
+    "question": "What is the future of teaching?",
+    "answer": "The future of teaching is being shaped by artificial intelligence (personalized learning, automated assessment, AI tutoring), competency-based education, virtual and augmented reality, global collaboration, increased emphasis on social-emotional learning, micro-credentials replacing traditional degrees, greater teacher leadership roles, expanded community schools, and evolving views of what schools are for. AI will augment but not replace teachers — the human elements of mentoring, motivation, relationship-building, and responsive instruction remain irreplaceable. The profession is likely to require more technological fluency and adaptability."
+  },
+  {
+    "question": "How is artificial intelligence affecting education?",
+    "answer": "AI is transforming education through adaptive learning platforms that personalize instruction, intelligent tutoring systems, automated essay scoring, chatbots for student support, predictive analytics for early intervention, AI-assisted curriculum development, language translation tools, and accessibility features. Concerns include data privacy, algorithmic bias, over-reliance on technology, academic integrity (AI-generated student work), and the digital divide. Teachers need professional development in AI literacy to effectively integrate AI tools while maintaining pedagogical judgment and ethical use."
+  },
+  {
+    "question": "What is competency-based education?",
+    "answer": "Competency-based education (CBE) measures student progress based on demonstrated mastery of specific knowledge and skills rather than seat time or credit hours. Students advance upon proving competency through various assessments, allowing self-pacing. Key features include clear competency definitions, transparent and measurable learning outcomes, multiple pathways and modalities, timely and differentiated support, and learning outcomes that emphasize real-world application. CBE is growing in K-12 and higher education, with states like New Hampshire and Maine leading implementation."
+  },
+  {
+    "question": "What is a community school?",
+    "answer": "A community school is a public school that serves as a hub for the neighborhood by integrating academics, health and social services, youth and community development, and community engagement. Community schools typically feature extended learning time, family engagement programs, collaborative leadership, health clinics, mental health services, and partnerships with local organizations. Research shows community schools improve attendance, academic achievement, and school climate while reducing discipline incidents and addressing out-of-school barriers to learning."
+  },
+  {
+    "question": "What is outdoor education?",
+    "answer": "Outdoor education uses natural settings as the primary context for learning, integrating academic content with environmental awareness, adventure activities, and personal development. Approaches range from nature-based preschools (forest schools) to wilderness programs and residential outdoor education centers. Benefits include improved physical health, enhanced environmental stewardship, stronger social skills, increased engagement, and deeper understanding of science and ecology. Research shows outdoor learning improves attendance, behavior, and academic achievement, particularly for students who struggle in traditional classroom settings."
+  },
+  {
+    "question": "What is social studies education?",
+    "answer": "Social studies education encompasses the integrated study of civics, history, geography, economics, and other social sciences to prepare students for informed citizenship. The C3 Framework (College, Career, and Civic Life) guides social studies instruction around inquiry, with an emphasis on developing questions, applying disciplinary tools, evaluating sources and evidence, and communicating conclusions. Effective social studies teaching uses primary sources, discussions, simulations, current events, project-based learning, and civic action to develop students' capacity for democratic participation."
+  },
+  {
+    "question": "What is mathematics education?",
+    "answer": "Mathematics education focuses on developing students' mathematical understanding, procedural fluency, problem-solving ability, and mathematical reasoning. Current best practices emphasize conceptual understanding before procedural fluency, productive struggle, multiple representations, real-world applications, mathematical discourse, and growth mindset. The math wars between traditional (emphasis on algorithms and practice) and reform (emphasis on understanding and exploration) approaches have moved toward an integrated balance. Standards like Common Core emphasize both conceptual understanding and procedural skill, along with mathematical practices."
+  },
+  {
+    "question": "What is science education?",
+    "answer": "Modern science education is guided by the Next Generation Science Standards (NGSS), which emphasize three-dimensional learning: disciplinary core ideas, science and engineering practices, and crosscutting concepts. Effective science teaching engages students in phenomena-driven inquiry, hands-on investigation, data analysis, scientific argumentation, and engineering design challenges. The 5E model (Engage, Explore, Explain, Elaborate, Evaluate) provides a common lesson structure. Science education aims to develop scientific literacy for all students, not just future scientists."
+  },
+  {
+    "question": "What is the writing process?",
+    "answer": "The writing process is a recursive approach to writing instruction that includes five stages: prewriting (brainstorming, planning), drafting (getting ideas on paper), revising (improving content and organization), editing (correcting grammar and mechanics), and publishing (sharing the final product). Writing workshop, developed by Lucy Calkins and others, structures classroom time around mini-lessons, independent writing, conferencing, and sharing. Effective writing instruction includes modeling, mentor texts, peer feedback, goal-setting, and writing across all content areas."
+  },
+  {
+    "question": "What is phonics instruction?",
+    "answer": "Phonics instruction teaches the relationships between letters (graphemes) and sounds (phonemes) to enable reading and spelling. Systematic, explicit phonics instruction follows a planned sequence from simple to complex patterns, includes direct teaching and practice, and is supported by decades of research as essential for beginning readers. Approaches include synthetic phonics (blending individual sounds), analytic phonics (analyzing whole words), and structured literacy programs like Orton-Gillingham, Wilson, and UFLI Foundations."
+  },
+  {
+    "question": "What is a school psychologist?",
+    "answer": "A school psychologist is a trained professional who applies expertise in mental health, learning, and behavior to help children and youth succeed academically, socially, and emotionally. Responsibilities include conducting psychological and educational assessments, developing intervention plans, providing counseling, consulting with teachers and parents, participating in IEP teams, crisis intervention, and supporting school-wide prevention programs. School psychologists require a specialist-level degree (Ed.S. or equivalent) and state certification. The recommended ratio is 1 school psychologist per 500 students."
+  },
+  {
+    "question": "What is co-teaching?",
+    "answer": "Co-teaching is an instructional delivery model where two teachers (typically a general education teacher and a special education teacher) share responsibility for planning, teaching, and assessing a group of students in an inclusive classroom. Co-teaching models include one teach/one assist, station teaching, parallel teaching, alternative teaching, and team teaching. Effective co-teaching requires shared planning time, compatible philosophies, clear roles, administrative support, and mutual respect. It supports inclusive education by bringing specialized expertise into the general education setting."
+  },
+  {
+    "question": "What is looping in education?",
+    "answer": "Looping is the practice of having a teacher advance to the next grade level with their students, staying with the same group for two or more years. Benefits include stronger teacher-student relationships, reduced transition anxiety, deeper understanding of individual student needs, more instructional time (less time spent on beginning-of-year routines), better parent-teacher partnerships, and continuity of instruction. Challenges include personality conflicts that persist, teacher preparation for multiple grade-level curricula, and limited flexibility in student placement."
+  },
+  {
+    "question": "What is the teaching profession's code of ethics?",
+    "answer": "Teaching codes of ethics establish standards for professional conduct and moral responsibility. Common principles include commitment to students (treating all students fairly, maintaining appropriate boundaries, protecting student welfare), commitment to the profession (maintaining competence, honest representation of qualifications), confidentiality of student information, refusal to discriminate, and integrity in professional relationships. The NEA Code of Ethics and state-specific codes guide teacher behavior. Ethical violations can result in license revocation."
+  },
+  {
+    "question": "What is the impact of teacher expectations on student achievement?",
+    "answer": "Teacher expectations significantly influence student performance through the Pygmalion effect (or Rosenthal effect), where higher expectations lead to higher achievement and lower expectations lead to lower achievement. Teachers unconsciously communicate expectations through the quality and quantity of attention, difficulty of questions asked, wait time, feedback quality, and warmth. Research shows teacher expectations can be biased by race, gender, and socioeconomic status. Awareness of implicit bias and maintaining high expectations for all students are essential for equitable teaching."
+  },
+  {
+    "question": "What is flexible seating in the classroom?",
+    "answer": "Flexible seating gives students choice in where and how they sit during learning. Options include standing desks, stability balls, wobble stools, floor cushions, bean bags, café tables, and traditional desks. Proponents argue it increases student comfort, autonomy, engagement, and movement, which supports focus and health. Implementation requires clear expectations, gradual introduction, and ongoing monitoring. Research is still emerging, but many teachers report improved behavior and engagement when students have seating choices."
+  },
+  {
+    "question": "What is personalized learning?",
+    "answer": "Personalized learning tailors education to each student's strengths, needs, interests, and pace. It includes learner profiles (documenting individual needs), personal learning paths (flexible sequencing and pacing), competency-based progression (advancing upon mastery), and flexible learning environments. Technology plays a key role through adaptive software, learning management systems, and data analytics. Personalized learning overlaps with differentiation but goes further in giving students agency over their learning. Implementation challenges include technology infrastructure, teacher training, and assessment design."
+  },
+  {
+    "question": "What is the Harkness method?",
+    "answer": "The Harkness method is a discussion-based teaching approach where students sit around an oval table and engage in peer-to-peer academic dialogue with minimal teacher direction. Developed at Phillips Exeter Academy, it emphasizes student ownership of learning, collaborative inquiry, active listening, and evidence-based reasoning. The teacher serves as a facilitator, posing initial questions and monitoring discussion but allowing students to direct the conversation. Harkness develops critical thinking, communication skills, and intellectual confidence while promoting equity of voice in the classroom."
+  },
+  {
+    "question": "What is interdisciplinary teaching?",
+    "answer": "Interdisciplinary teaching integrates knowledge and methods from multiple subject areas to explore themes, problems, or questions that transcend traditional disciplinary boundaries. It helps students see connections across subjects, develop transfer skills, and tackle complex real-world problems. Examples include combining science and social studies to study climate change, or integrating math and art through geometric design. Effective interdisciplinary teaching requires collaboration among teachers, careful alignment of standards, and authentic driving questions."
+  },
+  {
+    "question": "What is the role of school librarians?",
+    "answer": "School librarians (also called library media specialists) serve as instructional partners, information specialists, and program administrators. They teach research skills, information literacy, and digital citizenship; curate diverse collections; support curriculum with resources; promote reading; provide technology integration support; and create equitable access to information. Modern school librarians collaborate with teachers on inquiry-based learning, help students evaluate sources, and champion intellectual freedom. Research shows schools with full-time librarians have higher student achievement and reading scores."
+  },
+  {
+    "question": "What is the impact of class size reduction?",
+    "answer": "Class size reduction has been one of the most studied educational interventions. The Tennessee STAR study, the largest randomized experiment in education, found that students in smaller classes (13-17 students) significantly outperformed those in regular classes (22-26 students), with the greatest gains for minority and low-income students in early grades. Benefits include more individualized attention, better behavior management, stronger relationships, and increased student participation. The main barrier is cost, as smaller classes require more teachers and classrooms."
+  },
+  {
+    "question": "What is the role of educational research?",
+    "answer": "Educational research uses systematic methods to study teaching, learning, and educational systems to inform evidence-based practice and policy. Types include quantitative studies (experiments, surveys), qualitative studies (case studies, ethnography), mixed methods, action research, and meta-analyses. Important research institutions include the Institute of Education Sciences (IES), What Works Clearinghouse, and RAND Corporation. Evidence-based practice means teachers and policymakers ground decisions in research findings rather than tradition, ideology, or intuition alone."
+  },
+  {
+    "question": "What is the relationship between poverty and school readiness?",
+    "answer": "Children from low-income families often start school with significant disadvantages in vocabulary, early literacy, numeracy, and social-emotional skills — a phenomenon known as the readiness gap. By age 3, children from affluent families may hear 30 million more words than peers in poverty (Hart and Risley study). Contributing factors include limited access to books, quality childcare, healthcare, and enrichment activities. High-quality early childhood programs like Head Start, home visiting programs, and community partnerships can help narrow the readiness gap."
+  },
+  {
+    "question": "What is the importance of teacher well-being?",
+    "answer": "Teacher well-being directly impacts teaching quality, student outcomes, school culture, and teacher retention. Well-being encompasses physical health, mental health, job satisfaction, work-life balance, professional fulfillment, and supportive relationships. Schools that prioritize teacher well-being through reasonable workloads, supportive leadership, collaborative culture, professional growth opportunities, mental health resources, and recognition see lower turnover, better instruction, and improved school climate. Teacher well-being has received increased attention post-pandemic as burnout and attrition have accelerated."
+  },
+  {
+    "question": "What is continuous improvement in schools?",
+    "answer": "Continuous improvement is a systematic, ongoing process of examining data, identifying problems of practice, testing potential solutions, measuring results, and scaling what works. Frameworks include Plan-Do-Study-Act (PDSA) cycles, improvement science, and the Carnegie Foundation's Networked Improvement Communities. Key principles include being problem-specific and user-centered, focusing on variation in performance, seeing the system that produces outcomes, and using disciplined inquiry. Continuous improvement shifts schools from compliance-driven reform to evidence-based, collaborative problem-solving."
+  },
+  {
+    "question": "What is teacher recruitment?",
+    "answer": "Teacher recruitment encompasses strategies to attract qualified individuals into the teaching profession. Effective recruitment involves competitive compensation, loan forgiveness programs, residency programs, grow-your-own pathways (recruiting from the local community), alternative certification routes, strong university partnerships, positive school culture messaging, and targeted outreach to underrepresented groups. The teacher pipeline requires attention at all stages: attracting high school students to education, supporting them through preparation programs, and retaining them through the early career years."
+  },
+  {
+    "question": "What is teacher retention?",
+    "answer": "Teacher retention refers to keeping qualified teachers in the profession and in their schools. Annual teacher turnover is approximately 8% nationally, with higher rates in high-poverty and high-minority schools. Key retention factors include competitive salary, supportive administration, manageable workload, positive school culture, professional growth opportunities, teacher autonomy, new teacher mentoring, and adequate resources. Research shows improving working conditions is more effective than salary alone in retaining teachers. High turnover disrupts student learning, increases costs, and disproportionately harms the most vulnerable students."
+  },
+  {
+    "question": "What is the impact of teacher quality on student outcomes?",
+    "answer": "Research consistently identifies teacher quality as the most significant school-based factor affecting student achievement. Studies show that students assigned to highly effective teachers gain significantly more learning than those with less effective teachers, and these effects persist over time. The difference between a highly effective and ineffective teacher can represent a full year of additional learning. Effective teachers demonstrate strong content knowledge, pedagogical skill, high expectations, ability to build relationships, adaptive instruction, and commitment to continuous improvement."
+  },
+  {
+    "question": "What is a growth model in education?",
+    "answer": "A growth model measures how much students learn over time, focusing on individual progress rather than just proficiency at a single point. Student growth models (like SGP — Student Growth Percentiles, or value-added models) track academic growth from one assessment to the next. Growth models are used in accountability systems, teacher evaluations, and instructional planning. Advantages include recognizing teacher impact regardless of starting levels and providing more equitable measures of school effectiveness. Limitations include measurement error and the complexity of isolating teacher influence."
+  },
+  {
+    "question": "What is genius hour in the classroom?",
+    "answer": "Genius hour (also called 20% time or passion projects) is a dedicated period where students explore their own interests and passions through self-directed learning projects. Inspired by Google's 20% time policy, students choose a topic, develop a driving question, conduct research, create a product, and present their learning. Teachers provide structure, mini-lessons, and guidance while students develop autonomy, creativity, and intrinsic motivation. Genius hour integrates inquiry skills, technology, and content standards while honoring student voice and agency."
+  },
+  {
+    "question": "What is culturally sustaining pedagogy?",
+    "answer": "Culturally sustaining pedagogy (CSP), developed by Django Paris, extends culturally responsive teaching by explicitly sustaining and supporting the linguistic, literate, and cultural practices of students and their communities. Rather than simply responding to or including culture, CSP positions students' cultural practices as assets to be maintained and developed. It challenges assimilationist approaches, values multilingualism, centers community knowledge, and prepares students to be critical participants in a diverse democracy while maintaining pride in their cultural heritage."
+  },
+  {
+    "question": "What is the Montessori method for older students?",
+    "answer": "Montessori education extends beyond early childhood through elementary (ages 6-12) and adolescent (ages 12-18) levels. Upper elementary features interdisciplinary 'great lessons,' long-term research projects, peer collaboration, and going-out experiences in the community. Adolescent programs (Erdkinder or 'children of the earth') feature real-world work experiences, micro-economies, land-based learning, and community engagement. The approach maintains core Montessori principles of student choice, self-pacing, hands-on learning, mixed-age grouping, and intrinsic motivation while adapting to developmental needs."
+  },
+  {
+    "question": "What is the Waldorf education approach?",
+    "answer": "Waldorf education, founded by Rudolf Steiner in 1919, is a holistic approach that integrates academic, artistic, and practical learning. Key features include delayed academics (formal reading instruction begins around age 7), emphasis on rhythm and routine, arts integration (painting, music, eurythmy, handwork), storytelling and oral tradition, limited technology use in early years, multi-year teacher-student relationships (teachers often stay with a class for multiple years), outdoor play, and attention to the whole child's development — head (thinking), heart (feeling), and hands (willing)."
+  },
+  {
+    "question": "What is the teaching job market like?",
+    "answer": "The teaching job market varies by subject, grade level, location, and region. High-demand areas include special education, mathematics, science, bilingual/ESL, and career/technical education. Rural and urban schools often have more vacancies than suburban districts. The post-pandemic period has intensified shortages across most areas. Factors affecting the market include declining education program enrollment, competitive salaries in other fields, retirement waves, and regional cost-of-living differences. Job seekers benefit from holding certifications in high-need areas and willingness to relocate."
+  },
+  {
+    "question": "What is school safety?",
+    "answer": "School safety encompasses physical security, emergency preparedness, and a supportive climate that prevents violence and promotes well-being. Components include building security measures, visitor protocols, emergency drills (fire, lockdown, severe weather), threat assessment teams, crisis response plans, mental health services, bullying prevention, and positive school climate initiatives. The whole-school safety approach balances physical security with relationship-building, mental health support, and preventive practices. Active shooter drills remain controversial regarding their effectiveness and impact on student anxiety."
+  },
+  {
+    "question": "What is the importance of teacher preparation programs?",
+    "answer": "Teacher preparation programs are the primary pathway to developing effective teachers. Quality programs include rigorous coursework in content and pedagogy, extensive clinical experiences (observing, assisting, and student teaching), training in culturally responsive instruction, assessment literacy, special education foundations, technology integration, and classroom management. Research shows teachers from well-designed programs are more effective and stay longer in the profession. Accreditation by CAEP (Council for the Accreditation of Educator Preparation) ensures program quality standards."
+  },
+  {
+    "question": "What is educational leadership?",
+    "answer": "Educational leadership encompasses the skills and practices needed to lead schools and districts toward improved student outcomes. Effective educational leaders set a clear vision, build collaborative culture, support instructional improvement, manage resources effectively, engage families and communities, create equitable systems, and develop other leaders. Leadership preparation typically requires a master's or doctoral degree and certification. Research shows principal quality is the second most important school-based factor (after teacher quality) affecting student achievement."
+  },
+  {
+    "question": "What is the role of educational policy?",
+    "answer": "Educational policy shapes how schools operate through laws, regulations, and funding decisions made at federal, state, and local levels. Federal policies include ESSA, IDEA, and Title IX. State policies govern standards, assessments, teacher certification, and school funding formulas. Local school boards set district-level policies. Policy debates include school choice, standardized testing, teacher evaluation, curriculum standards, school funding equity, and educational technology. Teachers are increasingly recognized as important voices in policy discussions that directly affect their practice and students."
+  },
+  {
+    "question": "What is the difference between pedagogy and andragogy?",
+    "answer": "Pedagogy refers to the art and science of teaching children, while andragogy, a concept developed by Malcolm Knowles, describes the principles of adult learning. Key differences: children's learning is often teacher-directed while adult learning is self-directed; children may lack context while adults bring rich prior experience; children's readiness is developmental while adults learn when they see immediate relevance; and children may accept content as prescribed while adults need to understand why. Understanding both is important for teachers in professional development settings and for teaching older students."
+  },
+  {
+    "question": "What is the teaching profession like around the world?",
+    "answer": "Teaching varies dramatically across countries. In Finland, teaching is a highly selective, prestigious profession requiring a master's degree, with strong autonomy and trust. In Singapore and South Korea, teachers are well-paid and respected. In many developing countries, teachers face large class sizes, limited resources, and low salaries. International comparisons (PISA, TIMSS) show that top-performing countries generally invest in teacher quality through rigorous selection, strong preparation, competitive compensation, and professional respect. The status of teaching reflects societal values about education."
+  },
+  {
+    "question": "What is education in Finland like?",
+    "answer": "Finland's education system is widely regarded as one of the world's best. Key features include highly selective teacher preparation (acceptance rates under 10%), master's degree requirement for all teachers, strong teacher autonomy and trust, no standardized testing until age 16, emphasis on play and well-being, shorter school days with more recess, minimal homework, no tracking or ability grouping until upper secondary, equitable funding, free meals and materials, and comprehensive support services. Finland's system demonstrates that high achievement is possible without competition, testing pressure, or school choice."
+  },
+  {
+    "question": "What is the teacher salary schedule?",
+    "answer": "Most public school districts use a salary schedule (also called a step-and-lane system) that determines teacher pay based on two factors: years of experience (steps) and education level (lanes). Teachers move up a step each year and across lanes when earning additional degrees or credits. Starting salaries are at the bottom-left of the grid, while maximum salaries (top-right) require both many years of experience and advanced education. Some districts also offer supplemental pay for coaching, department leadership, mentoring, or teaching in high-need subjects or schools."
+  },
+  {
+    "question": "What is merit pay for teachers?",
+    "answer": "Merit pay (or performance pay) links teacher compensation to measures of effectiveness, typically student achievement data or evaluation ratings, rather than relying solely on experience and education. Proponents argue it incentivizes excellence and rewards effective teaching. Critics contend it promotes competition over collaboration, relies on flawed measures (standardized test scores), narrows curriculum, and can be biased against teachers serving disadvantaged populations. Research on merit pay's effectiveness is mixed, with most studies showing minimal impact on student achievement."
+  },
+  {
+    "question": "What is the importance of vocabulary instruction?",
+    "answer": "Vocabulary knowledge is strongly correlated with reading comprehension, academic achievement, and overall school success. Effective vocabulary instruction includes direct, explicit teaching of high-utility academic words; rich, meaningful context and examples; multiple exposures across contexts; word-learning strategies (morphology, context clues, cognates); word consciousness and enthusiasm for language; and reading widely. Isabel Beck's three-tier model categorizes words by frequency and utility: Tier 1 (basic everyday words), Tier 2 (high-frequency academic words — the primary instructional focus), and Tier 3 (domain-specific content vocabulary)."
+  },
+  {
+    "question": "What is a professional learning network (PLN)?",
+    "answer": "A professional learning network is a self-directed, informal learning community that a teacher cultivates through social media, conferences, blogs, podcasts, and online communities. PLNs connect educators across geographic boundaries to share ideas, resources, and support. Platforms include Twitter/X (#edchat, subject-specific hashtags), Facebook groups, Instagram (teacher community), TikTok, Pinterest, blogs, podcasts, and platforms like Edutopia and Teaching Channel. PLNs supplement formal professional development by providing ongoing, personalized, just-in-time learning from a diverse community of practitioners."
+  },
+  {
+    "question": "What is teacher self-care?",
+    "answer": "Teacher self-care involves intentional practices to maintain physical, emotional, and mental well-being in a demanding profession. Strategies include setting work boundaries (not checking email after hours), regular exercise, adequate sleep, healthy nutrition, mindfulness and meditation, pursuing hobbies and interests outside education, maintaining supportive friendships, seeking professional counseling when needed, practicing gratitude, and saying no to overcommitment. Self-care is not selfish — teachers who care for themselves are more effective, patient, and present for their students."
+  },
+  {
+    "question": "What is the relationship between teacher education and student outcomes?",
+    "answer": "Research on the relationship between teacher education and student outcomes yields complex findings. Teachers with strong content knowledge in their subject area produce better student outcomes. The value of a master's degree depends on its relevance and quality. National Board Certification is positively associated with student achievement. Student teaching quality and length matter more than coursework alone. Alternative certification programs produce variable results. The most consistent finding is that teacher effectiveness improves substantially during the first few years of experience, then levels off."
+  },
+  {
+    "question": "What is educational neuroscience?",
+    "answer": "Educational neuroscience (also called Mind, Brain, and Education science) is an interdisciplinary field that applies findings from neuroscience, cognitive science, and psychology to education. Key findings include the importance of sleep for memory consolidation, the role of emotion in learning, brain plasticity throughout life, the impact of stress on cognition, how spaced practice strengthens retention, the value of retrieval practice, the role of executive function in academic success, and how social interaction supports learning. This field helps bridge the gap between brain research and classroom practice."
+  },
+  {
+    "question": "What is spaced practice?",
+    "answer": "Spaced practice (also called distributed practice or the spacing effect) is the learning strategy of spreading study sessions over time rather than cramming. Research consistently shows that spaced practice produces significantly better long-term retention than massed practice. In the classroom, teachers can implement spaced practice through spiral curriculum design, regular low-stakes quizzing, homework that reviews previously learned material, interleaving different topics, and cumulative assessments. Spaced practice works because the effort of retrieving partially forgotten information strengthens memory traces."
+  },
+  {
+    "question": "What is retrieval practice?",
+    "answer": "Retrieval practice is the learning strategy of actively recalling information from memory rather than passively re-reading or reviewing. Research by cognitive scientists like Henry Roediger and Mark McDaniel demonstrates that the act of retrieval itself strengthens memory and deepens understanding. Classroom applications include frequent low-stakes quizzing, brain dumps, flashcards, think-pair-share, exit tickets, and practice tests. Retrieval practice is one of the most evidence-supported learning strategies and benefits students across all grade levels and subjects."
+  },
+  {
+    "question": "What is interleaving in education?",
+    "answer": "Interleaving is a learning strategy where students practice different types of problems or study different topics in mixed sequences rather than in blocked groups. For example, instead of practicing 20 addition problems then 20 subtraction problems, students alternate between them. Research shows interleaving improves long-term retention and the ability to discriminate between problem types, though it may feel more difficult initially. Interleaving is particularly effective in mathematics and science and works well when combined with spaced practice and retrieval practice."
+  },
+  {
+    "question": "What is dual coding theory?",
+    "answer": "Dual coding theory, developed by Allan Paivio, proposes that information is processed and stored through two distinct channels: verbal (words) and visual (images). When learners receive information through both channels simultaneously, learning is enhanced because two memory traces are created instead of one. In the classroom, dual coding means pairing words with visuals: diagrams with explanations, vocabulary with images, timelines with narratives, and graphic organizers with content. It is a research-supported strategy for improving comprehension and retention across all subjects."
+  },
+  {
+    "question": "What is the importance of questioning in teaching?",
+    "answer": "Effective questioning is one of the most powerful teaching tools. Questions activate prior knowledge, promote critical thinking, check understanding, guide discussion, encourage participation, and deepen learning. Techniques include wait time (giving students 3-5 seconds to think before calling on someone), higher-order questions (Bloom's analysis, evaluation, creation levels), cold calling, think-pair-share, Socratic questioning, and follow-up probes. Research shows teachers often ask too many low-level recall questions and provide insufficient wait time. Quality questioning develops students' reasoning and metacognitive skills."
+  },
+  {
+    "question": "What is the teacher pipeline?",
+    "answer": "The teacher pipeline describes the pathway from interest in teaching to becoming an experienced, effective educator. Stages include attraction to the profession (often influenced by personal experiences with teachers), enrollment in a preparation program, completion of student teaching, certification, hiring, induction and mentoring during early career years, and ongoing professional development and retention. Pipeline leaks occur at every stage: fewer students pursue education degrees, some don't complete programs, many leave within the first five years. Strengthening the pipeline requires interventions at every stage."
+  },
+  {
+    "question": "What is restorative practice in schools?",
+    "answer": "Restorative practices in schools are a framework for building community and responding to conflict that emphasizes repairing harm through inclusive processes. Proactive practices include community circles, affective statements, and relationship-building activities. Responsive practices include restorative conferences, peer mediation, and reentry circles for students returning from suspension. The continuum ranges from informal (affective questions and statements) to formal (conferences with trained facilitators). Research shows restorative practices reduce suspensions, decrease racial discipline disparities, and improve school climate and relationships."
+  },
+  {
+    "question": "What is the transition from student to teacher?",
+    "answer": "The transition from student teacher to professional teacher, often called the 'reality shock' or 'praxis shock,' is a challenging period where new teachers must navigate the full complexity of teaching independently. Common challenges include classroom management, time management, curriculum planning, grading workloads, parent communication, school politics, isolation, and the gap between idealized preparation and messy reality. Effective induction programs, mentoring, reduced initial workload, collaborative culture, and administrative support significantly ease this transition and improve retention."
+  },
+  {
+    "question": "What is wait time in teaching?",
+    "answer": "Wait time is the pause between a teacher asking a question and calling on a student (Wait Time 1) or between a student's response and the teacher's reaction (Wait Time 2). Research by Mary Budd Rowe found that increasing wait time to 3-5 seconds dramatically improves the length and quality of student responses, the number of students volunteering, the complexity of thinking, student-to-student interaction, and overall achievement. Most teachers wait less than one second. Extended wait time is one of the simplest yet most powerful changes a teacher can make."
+  },
+  {
+    "question": "What is a makerspace in education?",
+    "answer": "A makerspace is a collaborative workspace in a school where students design, build, tinker, and create using both high-tech (3D printers, laser cutters, robotics, coding) and low-tech (wood, fabric, cardboard, art supplies) materials. Makerspaces promote STEM learning, creativity, problem-solving, design thinking, and growth mindset through hands-on, student-directed projects. They align with constructionist learning theory (Seymour Papert) — that people learn best by making things. Makerspaces can be permanent rooms or mobile carts adapted to any budget."
+  },
+  {
+    "question": "What is design thinking in education?",
+    "answer": "Design thinking is a human-centered problem-solving process used in education to develop students' creativity, empathy, and innovative thinking. The five stages are: Empathize (understand the user's needs), Define (clearly articulate the problem), Ideate (brainstorm solutions), Prototype (build a testable solution), and Test (gather feedback and iterate). Teachers use design thinking for project-based learning, STEM challenges, social innovation projects, and redesigning classroom processes. It teaches students that failure is part of the learning process and that iterative improvement leads to better solutions."
+  },
+  {
+    "question": "What are micro-credentials in education?",
+    "answer": "Micro-credentials are competency-based, digital certifications that verify a teacher has mastered a specific skill or area of knowledge. Unlike traditional professional development (seat-time based), micro-credentials require demonstrating competency through evidence from classroom practice. Organizations like Digital Promise, BloomBoard, and state education agencies offer micro-credential programs. Topics range from culturally responsive teaching to data literacy to specific technology tools. Micro-credentials offer personalized, flexible professional learning and are increasingly recognized for licensure renewal and career advancement."
+  },
+  {
+    "question": "What is the teaching profession's relationship with artificial intelligence?",
+    "answer": "AI is reshaping teaching through tools for personalized learning, automated grading, lesson planning assistance, language translation, accessibility features, and administrative efficiency. Teachers are grappling with challenges including AI-generated student work (academic integrity), equity of access, data privacy, algorithmic bias, and maintaining the human elements of education. The emerging consensus is that AI should augment rather than replace teachers, who bring irreplaceable qualities of empathy, mentoring, motivation, and responsive human connection. AI literacy is becoming an essential professional competency for teachers."
+  },
+  {
+    "question": "What is place-based education?",
+    "answer": "Place-based education uses the local community and environment as a starting point for teaching across disciplines. Students investigate local history, ecology, culture, economics, and civic issues through fieldwork, community partnerships, and real-world projects. This approach increases relevance and engagement, develops community connections, promotes environmental stewardship, and builds civic participation. Examples include studying local watershed ecology in science, documenting community oral histories in language arts, or analyzing local economic data in mathematics. Place-based education is particularly powerful in rural communities."
+  },
+  {
+    "question": "How do I write a teaching resume?",
+    "answer": "An effective teaching resume includes: a professional summary highlighting your teaching philosophy and key strengths; education section listing degrees, certifications, and relevant coursework; teaching experience with specific accomplishments (use data when possible, e.g., 'improved reading scores by 15%'); student teaching experience; relevant skills (technology proficiency, bilingual abilities, specialized training); professional development and conferences; extracurricular activities you can lead; and professional memberships. Tailor your resume to each position, emphasize student impact over duties, and keep it to 1-2 pages. Include a cover letter that tells your teaching story."
+  },
+  {
+    "question": "What are common teaching interview questions?",
+    "answer": "Common teaching interview questions include: Why do you want to be a teacher? How do you handle classroom management? Describe your teaching philosophy. How do you differentiate instruction? How do you assess student learning? Tell me about a challenging student situation and how you handled it. How do you communicate with parents? What role does technology play in your classroom? How do you support English language learners and students with special needs? What would we see if we walked into your classroom? Prepare specific examples, demonstrate knowledge of the school, and show genuine passion for students."
+  },
+  {
+    "question": "What is the importance of teacher collaboration?",
+    "answer": "Teacher collaboration is one of the strongest predictors of school improvement and student achievement. Collaborative practices include co-planning lessons, analyzing student work together, observing each other's classrooms, sharing effective strategies, and participating in PLCs. Benefits include reduced isolation, shared responsibility for student success, distributed expertise, emotional support, improved instructional quality, and more consistent student experiences. Schools that build time for meaningful collaboration, rather than just administrative meetings, see the greatest gains. Collaboration is most effective when focused on student learning data."
+  },
+  {
+    "question": "What is a school improvement plan?",
+    "answer": "A school improvement plan (SIP) is a strategic document that outlines goals, strategies, and action steps for improving student achievement and school effectiveness. Components include a needs assessment based on data analysis, measurable goals aligned to school priorities, evidence-based strategies, professional development plans, resource allocation, timelines, person(s) responsible, and progress monitoring procedures. Effective SIPs are developed collaboratively with input from teachers, parents, and community members, and are treated as living documents revised based on ongoing data review."
+  },
+  {
+    "question": "What is the impact of socioeconomic status on education?",
+    "answer": "Socioeconomic status (SES) is one of the strongest predictors of educational outcomes. Higher SES is associated with better access to quality schools, experienced teachers, enrichment activities, healthcare, nutrition, and stable housing. Lower SES is associated with higher rates of chronic absenteeism, mobility, trauma exposure, and limited access to technology and educational resources at home. The SES achievement gap is evident before kindergarten and widens over time. Addressing SES impacts requires both in-school interventions (high-quality instruction, wraparound services) and broader societal investments in families and communities."
+  },
+  {
+    "question": "What is educational assessment literacy?",
+    "answer": "Assessment literacy is the ability to design, administer, analyze, and use assessments effectively to improve student learning. Assessment-literate teachers can select appropriate assessment methods for different purposes, create valid and reliable assessments, analyze item-level data, interpret standardized test results, use data to differentiate instruction, communicate assessment information to students and parents, and distinguish between assessment of learning (summative) and assessment for learning (formative). Assessment literacy is increasingly recognized as a core professional competency that is often underdeveloped in teacher preparation programs."
+  },
+  {
+    "question": "What is the importance of feedback from students?",
+    "answer": "Student feedback provides valuable information about instructional effectiveness, classroom climate, and students' learning experiences. Methods include surveys (including validated instruments like Tripod 7Cs), exit tickets with open-ended questions, student conferences, suggestion boxes, and course evaluations. Research shows that student perceptions of teaching quality are among the most reliable indicators of effective instruction. Teachers who regularly seek and act on student feedback improve their practice, strengthen relationships, and model the growth mindset they want students to develop."
+  }
+]
